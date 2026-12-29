@@ -2,6 +2,8 @@
 
 Based on Marlin 2.1.3. Build env: `STM32H743VI_btt` (use `STM32H723VG_btt` if your SKR 3 EZ has the H723 chip). Copy `.pio/build/STM32H743VI_btt/firmware.bin` to the SD card and power cycle.
 
+Prebuilt firmware (STM32H743): [firmware.bin](https://github.com/mchiappinam/Marlin-2.1.2_SKR3-EZ_E5P/raw/master/firmware/firmware.bin)
+
 This config uses a dual gear extruder (E steps 142.5) and Z steps 400. Stock Ender 5 Plus values would be `#define DEFAULT_AXIS_STEPS_PER_UNIT { 80, 80, 800, 93 }`.
 
 The original Marlin 2.1.2 config is on the `master` branch history (first commit: https://github.com/mchiappinam/Marlin-2.1.2_SKR3-EZ_E5P/commit/d66038b283b117eabed91eea00b2cf8d78d40f24).
